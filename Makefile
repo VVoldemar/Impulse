@@ -1,6 +1,6 @@
 CC := clang
 CFLAGS := -Wall -Wextra -Wpedantic -std=c11 -Iinclude -O3 -ffast-math -march=native
-LDFLAGS := -flto -lSDL3
+LDFLAGS := -flto -lSDL3 -lm
 
 TARGET := impulse
 BUILD_DIR := build
